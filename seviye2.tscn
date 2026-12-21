@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://dhe0cp82sdpa3"]
+
+[ext_resource type="Script" uid="uid://ccgfv6y08wlw6" path="res://assets/oda.gd" id="1_ed6ce"]
+[ext_resource type="Texture2D" uid="uid://dby6ebdyf34ij" path="res://assets/mutfak/bos_mutfakk.png" id="2_k1ny2"]
+[ext_resource type="Texture2D" uid="uid://urbfr5ueo75c" path="res://assets/kedi_sarmasik.png" id="4_0r05k"]
+[ext_resource type="Texture2D" uid="uid://bf4bjv2ykedvh" path="res://assets/mutfak/bakir_tencere.png" id="4_ncko6"]
+[ext_resource type="Script" uid="uid://bg5g6bey26per" path="res://assets/esya.gd" id="4_utl34"]
+[ext_resource type="Texture2D" uid="uid://t8sdlt7j2xlb" path="res://assets/mutfak/masa.png" id="5_7q5cn"]
+[ext_resource type="Texture2D" uid="uid://b3oonpnwat5np" path="res://assets/mutfak/ciceklivazo.png" id="6_0r05k"]
+[ext_resource type="Texture2D" uid="uid://d1mt7y7dv8o86" path="res://assets/mutfak/dolma.png" id="7_ijvhw"]
+[ext_resource type="Texture2D" uid="uid://cjq58nvhdid5v" path="res://assets/mutfak/kasiklik_üst.png" id="8_rije8"]
+[ext_resource type="Texture2D" uid="uid://bg646tpccsi0" path="res://assets/mutfak/nostaljikradyo.png" id="9_4kkig"]
+[ext_resource type="Texture2D" uid="uid://c3cr7abgye81y" path="res://assets/mutfak/sarma.png" id="10_b73u3"]
+[ext_resource type="Texture2D" uid="uid://bl7lk6h1dox23" path="res://assets/mutfak/sarmasik.png" id="11_r7uqk"]
+[ext_resource type="Texture2D" uid="uid://0vrnpjwvafgg" path="res://assets/mutfak/baklava.png" id="12_qoupj"]
+[ext_resource type="Texture2D" uid="uid://co2bc1r1mu8g0" path="res://assets/mutfak/tabure.png" id="13_vbjfc"]
+[ext_resource type="Texture2D" uid="uid://cuphonmd6taer" path="res://assets/mutfak/yogurt.png" id="14_j7c1x"]
+[ext_resource type="Texture2D" uid="uid://cp5t2w4koxnx3" path="res://assets/mutfak/susduvarcanagi.png" id="15_vbhk4"]
+[ext_resource type="Texture2D" uid="uid://d3rknrsaghyw3" path="res://assets/mutfak/bakircaydanliklar.png" id="16_0cbff"]
+[ext_resource type="Script" uid="uid://b8yssxtabo35u" path="res://assets/arayuz.gd" id="16_j7c1x"]
+[ext_resource type="Texture2D" uid="uid://douo5cgksbex5" path="res://assets/mutfak/bakircanaksus.png" id="17_vcv2v"]
+[ext_resource type="Texture2D" uid="uid://d2e0bwsc74rih" path="res://assets/mutfak/baharatliklar.png" id="18_ifwkg"]
+[ext_resource type="Texture2D" uid="uid://cq4uu7qn2yfai" path="res://assets/mutfak/alt_buyuk_kasiklik.png" id="19_xmfb2"]
+[ext_resource type="Texture2D" uid="uid://ci8fdgigx7sky" path="res://assets/mutfak/recelkavanozlari.png" id="20_11jxn"]
+[ext_resource type="Texture2D" uid="uid://82w7e65qsp3l" path="res://assets/mutfak/lavabo.png" id="21_h5koq"]
+[ext_resource type="Script" uid="uid://dfs333bsf0mxb" path="res://assets/rehber.gd" id="24_4kkig"]
+[ext_resource type="Texture2D" uid="uid://dm6bdq7iuyfi1" path="res://assets/rehber.png" id="25_b73u3"]
+[ext_resource type="Texture2D" uid="uid://lxi5bj40dg33" path="res://assets/kedi2.png" id="26_r7uqk"]
+[ext_resource type="Script" uid="uid://b3irgeenuq2se" path="res://assets/anilar.gd" id="27_b73u3"]
+
+[node name="Oda" type="Node2D" unique_id=1808752733]
+position = Vector2(4, 0)
+script = ExtResource("1_ed6ce")
+
+[node name="Esyasizoda1" type="Sprite2D" parent="." unique_id=209720636]
+position = Vector2(960, 490)
+texture = ExtResource("2_k1ny2")
+
+[node name="Serit" type="ColorRect" parent="." unique_id=1193067495]
+offset_left = 9.0
+offset_top = 855.0
+offset_right = 1929.0
+offset_bottom = 1075.0
+mouse_filter = 2
+color = Color(0.8392157, 0.5176471, 0.29803923, 0.7764706)
+
+[node name="Mesaj" type="Label" parent="." unique_id=167306512]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 40
+
+[node name="Sure" type="Label" parent="." unique_id=1111044689]
+offset_left = 159.0
+offset_top = 22.0
+offset_right = 384.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(1, 0.5137255, 0.4627451, 1)
+theme_override_colors/font_shadow_color = Color(0.13333334, 0.043137256, 0.101960786, 0.7254902)
+theme_override_font_sizes/font_size = 40
+text = "Süre:"
+
+[node name="Arayuz" type="CanvasLayer" parent="." unique_id=1378824774]
+script = ExtResource("16_j7c1x")
+sonraki_seviye = "res://seviye3.tscn"
+sure_saniye = 80
+golge_saydamlik = 0.15
+basarisiz_resmi = ExtResource("4_0r05k")
+
+[node name="BakirTencere" type="Sprite2D" parent="." unique_id=2050543311]
+position = Vector2(1469, 495)
+texture = ExtResource("4_ncko6")
+script = ExtResource("4_utl34")
+
+[node name="Masa" type="Sprite2D" parent="." unique_id=1817008465]
+position = Vector2(993, 740)
+texture = ExtResource("5_7q5cn")
+script = ExtResource("4_utl34")
+
+[node name="Ciceklivazo" type="Sprite2D" parent="." unique_id=329096474]
+position = Vector2(634, 338)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("6_0r05k")
+script = ExtResource("4_utl34")
+
+[node name="Dolma" type="Sprite2D" parent="." unique_id=2012309333]
+position = Vector2(1218, 412)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("7_ijvhw")
+script = ExtResource("4_utl34")
+
+[node name="KasiklikÜst" type="Sprite2D" parent="." unique_id=464700503]
+position = Vector2(967, 282)
+texture = ExtResource("8_rije8")
+script = ExtResource("4_utl34")
+
+[node name="Nostaljikradyo" type="Sprite2D" parent="." unique_id=2115029475]
+position = Vector2(531, 408)
+texture = ExtResource("9_4kkig")
+script = ExtResource("4_utl34")
+
+[node name="Sarma" type="Sprite2D" parent="." unique_id=892414702]
+position = Vector2(932, 665.00006)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("10_b73u3")
+script = ExtResource("4_utl34")
+
+[node name="Sarmasik" type="Sprite2D" parent="." unique_id=463430159]
+position = Vector2(1037, 41)
+texture = ExtResource("11_r7uqk")
+script = ExtResource("4_utl34")
+
+[node name="Baklava" type="Sprite2D" parent="." unique_id=1547896037]
+position = Vector2(1065, 696)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("12_qoupj")
+script = ExtResource("4_utl34")
+
+[node name="Tabure" type="Sprite2D" parent="." unique_id=1402886748]
+position = Vector2(511, 740)
+texture = ExtResource("13_vbjfc")
+script = ExtResource("4_utl34")
+
+[node name="Yogurt" type="Sprite2D" parent="." unique_id=695685206]
+position = Vector2(1156, 659)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("14_j7c1x")
+script = ExtResource("4_utl34")
+
+[node name="Susduvarcanagi" type="Sprite2D" parent="." unique_id=763647088]
+position = Vector2(437, 230)
+texture = ExtResource("15_vbhk4")
+script = ExtResource("4_utl34")
+
+[node name="Bakircaydanliklar" type="Sprite2D" parent="." unique_id=310829797]
+position = Vector2(875, 571)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("16_0cbff")
+script = ExtResource("4_utl34")
+
+[node name="Bakircanaksus" type="Sprite2D" parent="." unique_id=453525975]
+position = Vector2(1461, 164)
+texture = ExtResource("17_vcv2v")
+script = ExtResource("4_utl34")
+
+[node name="Baharatliklar" type="Sprite2D" parent="." unique_id=337978432]
+position = Vector2(1236, 35)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("18_ifwkg")
+script = ExtResource("4_utl34")
+
+[node name="AltBuyukKasiklik" type="Sprite2D" parent="." unique_id=398549434]
+position = Vector2(1466, 697)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("19_xmfb2")
+script = ExtResource("4_utl34")
+
+[node name="Recelkavanozlari" type="Sprite2D" parent="." unique_id=307562645]
+position = Vector2(1174.0001, 141.00002)
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("20_11jxn")
+script = ExtResource("4_utl34")
+
+[node name="Lavabo" type="Sprite2D" parent="." unique_id=1778706850]
+position = Vector2(1062, 353)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("21_h5koq")
+script = ExtResource("4_utl34")
+
+[node name="Rehber" type="CanvasLayer" parent="." unique_id=799186456]
+script = ExtResource("24_4kkig")
+nene_resmi = ExtResource("25_b73u3")
+kedi_resmi = ExtResource("26_r7uqk")
+
+[node name="Anilar" type="CanvasLayer" parent="." unique_id=1986959415]
+script = ExtResource("27_b73u3")

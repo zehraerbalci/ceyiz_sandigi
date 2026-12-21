@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c60earc15f0hd"]
+
+[ext_resource type="Script" uid="uid://d3xfj1m8rqf3d" path="res://assets/ana_menu.gd" id="1_7h0q2"]
+[ext_resource type="Texture2D" uid="uid://bpfaxuplfbj5f" path="res://assets/torunnene.png" id="2_n0vap"]
+[ext_resource type="Texture2D" uid="uid://dc26onax6rq1f" path="res://assets/ana_menu.jpeg" id="3_jhobn"]
+
+[node name="AnaMenu" type="Control" unique_id=1267210927]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7h0q2")
+karakter = ExtResource("2_n0vap")
+arka_plan = ExtResource("3_jhobn")

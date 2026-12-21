@@ -1,0 +1,142 @@
+[gd_scene format=3 uid="uid://d2h886al0eglp"]
+
+[ext_resource type="Script" uid="uid://ccgfv6y08wlw6" path="res://assets/oda.gd" id="1_1syi0"]
+[ext_resource type="Texture2D" uid="uid://bfsi7v65ajs2r" path="res://assets/oda1/esyasizoda1.png" id="2_qtbnr"]
+[ext_resource type="Texture2D" uid="uid://ckxye24wdvoah" path="res://assets/oda1/vitrin.png" id="3_401kx"]
+[ext_resource type="Script" uid="uid://bg5g6bey26per" path="res://assets/esya.gd" id="4_fabal"]
+[ext_resource type="Texture2D" uid="uid://dhs2pvf2anto7" path="res://assets/oda1/nazarboncugu.png" id="5_u5mhu"]
+[ext_resource type="Texture2D" uid="uid://cytfrwygu425e" path="res://assets/oda1/cinitablo.png" id="6_smvsb"]
+[ext_resource type="Texture2D" uid="uid://cd8qsl375csrv" path="res://assets/oda1/sagkoltuk.png" id="7_lhtno"]
+[ext_resource type="Texture2D" uid="uid://d22md4ynf011h" path="res://assets/oda1/solkoltuk.png" id="8_cp2yl"]
+[ext_resource type="Texture2D" uid="uid://doto5m11krg5" path="res://assets/oda1/masa.png" id="9_am8jy"]
+[ext_resource type="Texture2D" uid="uid://fdl85egygpsp" path="res://assets/oda1/caytakimi.png" id="10_bnipw"]
+[ext_resource type="Texture2D" uid="uid://qkf86oygarh5" path="res://assets/oda1/kapalisandik.png" id="11_kveb8"]
+[ext_resource type="Texture2D" uid="uid://deqryyyuda45e" path="res://assets/oda1/vazolar.png" id="12_6ixjn"]
+[ext_resource type="Texture2D" uid="uid://dfbrcei6pn8e5" path="res://assets/oda1/hattattablolar.png" id="13_ekct0"]
+[ext_resource type="Texture2D" uid="uid://bkndyh2kggidh" path="res://assets/oda1/raf.png" id="14_fabal"]
+[ext_resource type="Texture2D" uid="uid://dyjsue6ny8uuk" path="res://assets/oda1/lamba.png" id="15_u5mhu"]
+[ext_resource type="Script" uid="uid://b8yssxtabo35u" path="res://assets/arayuz.gd" id="16_u5mhu"]
+[ext_resource type="Texture2D" uid="uid://urbfr5ueo75c" path="res://assets/kedi_sarmasik.png" id="17_lhtno"]
+[ext_resource type="Script" uid="uid://dfs333bsf0mxb" path="res://assets/rehber.gd" id="17_smvsb"]
+[ext_resource type="Texture2D" uid="uid://dm6bdq7iuyfi1" path="res://assets/rehber.png" id="19_am8jy"]
+[ext_resource type="Texture2D" uid="uid://b8ri6dvl1k2a7" path="res://assets/kedi1.png" id="20_bnipw"]
+[ext_resource type="Script" uid="uid://b3irgeenuq2se" path="res://assets/anilar.gd" id="21_bnipw"]
+
+[node name="Oda" type="Node2D" unique_id=1808752733]
+position = Vector2(4, 0)
+script = ExtResource("1_1syi0")
+
+[node name="Esyasizoda1" type="Sprite2D" parent="." unique_id=209720636]
+position = Vector2(960, 540)
+texture = ExtResource("2_qtbnr")
+
+[node name="Serit" type="ColorRect" parent="." unique_id=1193067495]
+offset_top = 860.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.8392157, 0.5176471, 0.29803923, 0.7764706)
+
+[node name="Mesaj" type="Label" parent="." unique_id=167306512]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 40
+
+[node name="Vitrin" type="Sprite2D" parent="." unique_id=1387688781]
+position = Vector2(570.00006, 493)
+scale = Vector2(1.18, 1.18)
+texture = ExtResource("3_401kx")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(150, 950)
+
+[node name="Nazarboncugu" type="Sprite2D" parent="." unique_id=1848759181]
+position = Vector2(392, 320)
+texture = ExtResource("5_u5mhu")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(283, 950)
+
+[node name="Cinitablo" type="Sprite2D" parent="." unique_id=277823360]
+position = Vector2(743, 322)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("6_smvsb")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(416, 950)
+
+[node name="Sagkoltuk" type="Sprite2D" parent="." unique_id=330291813]
+position = Vector2(801, 584)
+texture = ExtResource("7_lhtno")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(549, 950)
+
+[node name="Solkoltuk" type="Sprite2D" parent="." unique_id=1891093468]
+position = Vector2(1126, 608)
+scale = Vector2(0.22, 0.22)
+texture = ExtResource("8_cp2yl")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(682, 950)
+
+[node name="Masa" type="Sprite2D" parent="." unique_id=1002210386]
+position = Vector2(969, 737)
+texture = ExtResource("9_am8jy")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(815, 950)
+
+[node name="Caytakimi" type="Sprite2D" parent="." unique_id=1493792552]
+position = Vector2(937, 639)
+texture = ExtResource("10_bnipw")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(948, 950)
+
+[node name="Kapalisandik" type="Sprite2D" parent="." unique_id=202659364]
+position = Vector2(1330, 683)
+texture = ExtResource("11_kveb8")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(1081, 950)
+
+[node name="Vazolar" type="Sprite2D" parent="." unique_id=1526967229]
+position = Vector2(1245, 511)
+texture = ExtResource("12_6ixjn")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(1214, 950)
+
+[node name="Hattattablolar" type="Sprite2D" parent="." unique_id=410456084]
+position = Vector2(1554, 479)
+texture = ExtResource("13_ekct0")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(1347, 950)
+
+[node name="Raf" type="Sprite2D" parent="." unique_id=1518125640]
+position = Vector2(1466, 396)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("14_fabal")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(1480, 950)
+
+[node name="Lamba" type="Sprite2D" parent="." unique_id=999054798]
+position = Vector2(949, 500)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("15_u5mhu")
+script = ExtResource("4_fabal")
+baslangic_konumu = Vector2(1613, 950)
+
+[node name="Sure" type="Label" parent="." unique_id=1111044689]
+offset_left = 261.0
+offset_top = 65.0
+offset_right = 486.0
+offset_bottom = 151.0
+theme_override_colors/font_color = Color(1, 0.5137255, 0.4627451, 1)
+theme_override_colors/font_shadow_color = Color(0.13333334, 0.043137256, 0.101960786, 0.7254902)
+theme_override_font_sizes/font_size = 40
+text = "Süre:"
+
+[node name="Arayuz" type="CanvasLayer" parent="." unique_id=1378824774]
+script = ExtResource("16_u5mhu")
+basarisiz_resmi = ExtResource("17_lhtno")
+
+[node name="Rehber" type="CanvasLayer" parent="." unique_id=475185086]
+script = ExtResource("17_smvsb")
+nene_resmi = ExtResource("19_am8jy")
+kedi_resmi = ExtResource("20_bnipw")
+
+[node name="Anilar" type="CanvasLayer" parent="." unique_id=1127764751]
+script = ExtResource("21_bnipw")
